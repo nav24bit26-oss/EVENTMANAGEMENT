@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Event Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>College Event Management</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#admin">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Welcome to Our College Event Portal</h2>
+      <p>Manage, explore, and register for all exciting college events!</p>
+      <button onclick="scrollToSection('events')">Explore Events</button>
+    </div>
+  </section>
+
+  <section id="events" class="events">
+    <h2>Upcoming College Events</h2>
+    <div id="eventContainer" class="event-grid">
+      <!-- Events will be loaded dynamically -->
+    </div>
+  </section>
+
+  <section id="register" class="register">
+    <h2>Event Registration</h2>
+    <form id="registrationForm">
+      <label>Full Name</label>
+      <input type="text" id="name" required placeholder="Enter your name" />
+
+      <label>Department</label>
+      <input type="text" id="dept" required placeholder="e.g., CSE, ECE, BBA" />
+
+      <label>Email</label>
+      <input type="email" id="email" required placeholder="Enter your email" />
+
+      <label>Selected Event</label>
+      <input type="text" id="eventName" readonly placeholder="Click 'Register' on an event" />
+
+      <button type="submit">Submit</button>
+      <p id="msg"></p>
+    </form>
+  </section>
+
+  <section id="admin" class="admin">
+    <h2>Registered Participants</h2>
+    <table id="adminTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Department</th>
+          <th>Email</th>
+          <th>Event</th>
+        </tr>
+      </thead>
+      <tbody id="registrationList"></tbody>
+    </table>
+    <button onclick="clearAll()">Clear All Records</button>
+  </section>
+
+  <footer>
+    <p>© 2025 College Event Management | Designed by Students</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
